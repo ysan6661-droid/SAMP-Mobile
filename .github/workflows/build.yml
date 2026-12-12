@@ -11,8 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: kuzia15/SAMP-Mobile
-          ref: GTA-2.11
+          repository: JohnPeriaX/samp-mobile-2.11.311
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
